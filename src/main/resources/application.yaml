@@ -97,7 +97,7 @@ invenio:
 quarkus:
   http:
     cors:
-      ~: true
+      enabled: true
       origins: http://localhost:8085
       headers: origin,content-type,accept,authorization
       access-control-max-age: 1
@@ -123,8 +123,8 @@ quarkus:
 
   hibernate-orm:
     dialect: org.hibernate.dialect.PostgreSQLDialect
-    database:
-      generation: none
+    schema-management:
+      strategy: none
     sql-load-script: no-file
 
   cache:
