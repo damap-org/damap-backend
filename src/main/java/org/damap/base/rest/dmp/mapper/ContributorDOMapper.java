@@ -39,7 +39,7 @@ public class ContributorDOMapper {
     }
 
     if (contributor.getContributorRoles() != null) {
-      contributorDO.setRoles(contributor.getContributorRoles());
+      contributorDO.setRoles(new HashSet<>(contributor.getContributorRoles()));
     } else {
       contributorDO.setRoles(new HashSet<>());
     }
@@ -92,7 +92,7 @@ public class ContributorDOMapper {
     contributor.setContact(contributorDO.isContact());
 
     if (contributorDO.getRoles() != null) {
-      contributor.setContributorRoles(contributorDO.getRoles());
+      contributor.setContributorRoles(new HashSet<>(contributorDO.getRoles()));
     } else {
       contributor.setContributorRoles(new HashSet<>());
     }

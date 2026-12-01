@@ -51,7 +51,7 @@
     <compiler-plugin.version>3.12.1</compiler-plugin.version>
     <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
     <quarkus.platform.group-id>io.quarkus</quarkus.platform.group-id>
-    <quarkus.platform.version>3.11.1</quarkus.platform.version>
+    <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
     <sonar.version>3.9.0.2155</sonar.version>
     <spotless.version>2.44.0.BETA1</spotless.version>
   </properties>
@@ -77,17 +77,17 @@
     </dependency>
     <dependency>
       <groupId>io.quarkus</groupId>
-      <artifactId>quarkus-junit5</artifactId>
+      <artifactId>quarkus-junit</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>io.quarkus</groupId>
-      <artifactId>quarkus-junit5-component</artifactId>
+      <artifactId>quarkus-junit-component</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>io.quarkus</groupId>
-      <artifactId>quarkus-junit5-mockito</artifactId>
+      <artifactId>quarkus-junit-mockito</artifactId>
       <scope>test</scope>
     </dependency>
     <dependency>
