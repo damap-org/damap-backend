@@ -133,11 +133,7 @@ public final class ProjectMapper {
   public ProjectDO convert(Project project, String projectId) {
     var result = new ProjectDO();
     result.setAcronym(project.getAcronym());
-    if (project.getProjectId() != null && !project.getProjectId().isEmpty()) {
-      result.setUniversityId(project.getProjectId().get(0).getIdentifier());
-    } else {
-      result.setUniversityId(projectId);
-    }
+    result.setUniversityId(projectId);
     result.setTitle(project.getTitle());
     result.setDescription(project.getDescription());
     var start = project.getStart();

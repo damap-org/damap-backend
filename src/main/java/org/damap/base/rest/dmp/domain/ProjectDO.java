@@ -17,7 +17,7 @@ public class ProjectDO {
   private String acronym;
 
   @Size(max = 255)
-  private String universityId;
+  private String universityId; // internal institutional ID
 
   private String description;
 
