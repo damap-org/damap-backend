@@ -22,7 +22,7 @@ public class Project extends PanacheEntity {
   private long version;
 
   @Column(name = "university_id")
-  private String universityId;
+  private String universityId; // internal institutional ID
 
   private String title;
 

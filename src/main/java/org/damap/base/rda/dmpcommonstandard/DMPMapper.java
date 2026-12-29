@@ -205,9 +205,8 @@ public final class DMPMapper extends AbstractMapper {
       if (projects.size() > 1 && strict) {
         throw new CommonStandardCompatibilityException("More than one project present.");
       }
-      String dmpIdString = data.getDmpId() != null ? data.getDmpId().getIdentifier() : null;
       for (var project : projects) {
-        target.setProject(projectMapper.convert(project, dmpIdString));
+        target.setProject(projectMapper.convert(project, null));
       }
     }
     List<ContributorDO> damapContributors = new ArrayList<>();
